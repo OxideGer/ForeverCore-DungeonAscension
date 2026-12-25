@@ -15,6 +15,8 @@
  * with this program. If not, see <http://www.gnu.org/licenses/>.
  */
 
+// Copy of HubProtocol.h from https://github.com/OxideGer/ForeverCore-Hub, so that this module builds without it.
+
 // ForeverCore Hub: how a server module talks to its tab in the client add-on (Addon/ForeverCoreHub). Header only, there is no
 // library: a module includes this file, listens with PlayerScript::OnAddonMessageSent and answers for itself. See README.md.
 //
@@ -28,7 +30,7 @@
 #include <string>
 #include <string_view>
 
-namespace Hub
+namespace Hub::inline ForDungeonAscension
 {
     inline constexpr char const* Prefix = "FCHUB";
     inline constexpr std::size_t MaxMessage = 255;
