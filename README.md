@@ -37,14 +37,17 @@ An optional module for [ForeverCore](https://github.com/Karrz1/ForeverCore), a s
 
 ## What it needs
 
-- The header `HubProtocol.h` from [ForeverCore-Hub](https://github.com/OxideGer/ForeverCore-Hub), also when nobody uses the add-on
-- Core hooks from [pull request 671](https://github.com/Karrz1/ForeverCore/pull/671)
+- A ForeverCore source with the small core hooks of this module, until ForeverCore includes them: [instance-capacity](https://github.com/OxideGer/ForeverCore/tree/hooks/instance-capacity), [creature-rates-level](https://github.com/OxideGer/ForeverCore/tree/hooks/creature-rates-level), [creature-loot](https://github.com/OxideGer/ForeverCore/tree/hooks/creature-loot)
+- Optional for players: the client add-on [ForeverCore-Hub](https://github.com/OxideGer/ForeverCore-Hub)
 
 ## Install
 
-The branch [dev-ForeverCore](https://github.com/OxideGer/ForeverCore/tree/dev-ForeverCore) already contains this module and everything it needs. With it, start at step 2.
+1. In your ForeverCore source folder, get the module:
 
-1. Copy `src` and `tests` into your ForeverCore source folder
+   ```
+   git clone https://github.com/OxideGer/ForeverCore-DungeonAscension.git src/modules/DungeonAscension
+   ```
+
 2. Configure with the module and build the worldserver:
 
    ```
@@ -61,17 +64,17 @@ Set `DungeonAscension.MaxPlayers.Dungeon` above 5 (up to 40) or bigger groups ca
 
 ## State
 
-Played on a beta server with the game client. Not tested yet: Linux and macOS builds.
+Played on a beta server with the game client, as part of the core branch. This standalone version was started on a test server, not played yet. Not tested: Linux and macOS builds.
 
 - A group of more than five is a raid group. Quest credit there needs `Quests.IgnoreRaid = 1` in `worldserver.conf`
 - The tier and its lock are forgotten when the server restarts or unloads the dungeon
 
 ## More details
 
-- [DungeonAscension](src/modules/DungeonAscension/README.md)
-- [DungeonAscensionLoot](src/modules/DungeonAscensionLoot/README.md)
-- [DungeonAscensionLevel60](src/modules/DungeonAscensionLevel60/README.md)
-- [DungeonAscensionMounts](src/modules/DungeonAscensionMounts/README.md)
+- [DungeonAscension](DungeonAscension/README.md)
+- [DungeonAscensionLoot](DungeonAscensionLoot/README.md)
+- [DungeonAscensionLevel60](DungeonAscensionLevel60/README.md)
+- [DungeonAscensionMounts](DungeonAscensionMounts/README.md)
 
 The notes in the module folders come from the ForeverCore source. Where they differ about testing, this page is newer.
 
