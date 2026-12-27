@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/cover.png" alt="Dungeon Ascension" width="860">
+<img src="images/forevercore-banner.png" alt="ForeverCore - Dungeon Ascension" width="860">
 
 # Dungeon Ascension
 
